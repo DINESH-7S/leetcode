@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/DINESH-7S/DINESH-7S/main/assets/banner-leetcode.svg" alt="leetcode" width="100%">
+
 # LeetCode solutions
 
 [![CI](https://github.com/DINESH-7S/leetcode/actions/workflows/ci.yml/badge.svg)](https://github.com/DINESH-7S/leetcode/actions/workflows/ci.yml)
